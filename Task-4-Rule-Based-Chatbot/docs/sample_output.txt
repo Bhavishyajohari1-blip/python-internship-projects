@@ -1,0 +1,29 @@
+========================================================
+  Rule-Based Terminal Assistant (Type 'help' or 'quit')
+========================================================
+Bot [STATE=GREETING]: Hello! How can I help you today?
+
+You: good morning
+Bot [greeting | conf=0.95 | state=RESOLUTION]: Hello! I'm your support assistant. Ask me about business hours, project submission, certificates, or type 'help' to see what I can do.
+
+You: What are your hours of operation?
+Bot [hours | conf=1.00 | state=RESOLUTION]: We operate Monday through Friday from 9:00 AM to 6:00 PM IST.
+
+You: How do I submit my project and when will I receive my certificate?
+Bot [submission, certificate | conf=1.00 | state=RESOLUTION]: I found answers to multiple questions:
+- (Submission) You can submit your public GitHub repository link through your Student Workspace.
+- (Certificate) Certificates are reviewed and issued within 3-5 business days after your code review.
+
+You: Can you predict tomorrow's weather?
+Bot [fallback | conf=0.00 | state=INTENT_IDENTIFICATION]: I'm not quite sure about that yet. Could you rephrase, or type 'help' to see supported topics?
+
+You: history
+Bot [history | conf=1.00 | state=RESOLUTION]: Session History:
+  1. [greeting] good morning
+  2. [hours] What are your hours of operation?
+  3. [submission, certificate] How do I submit my project and when will I receive my certificate?
+  4. [fallback] Can you predict tomorrow's weather?
+
+You: bye
+Bot [exit | conf=1.00 | state=EXIT]: Thanks for chatting! Have a great day.
+
