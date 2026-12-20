@@ -1,1 +1,211 @@
 
+ _   _                                         
+| | | | __ _ _ __   __ _ _ __ ___   __ _ _ __  
+| |_| |/ _` | '_ \ / _` | '_ ` _ \ / _` | '_ \ 
+|  _  | (_| | | | | (_| | | | | | | (_| | | | |
+|_| |_|\__,_|_| |_|\__, |_| |_| |_|\__,_|_| |_|
+                   |___/                       
+
+
+
+      +---+
+      |   |
+          |
+          |
+          |
+          |
+    =========
+
+Word:           _ _ _ _ _ _
+Attempts left:  6/6
+Correct:        None
+Wrong:          None
+
+> Type a letter to guess. Type 'hint' for 1 letter (-1 attempt) or 'quit' to exit.
+----------------------------------------------
+Your guess: e
+
+
+      +---+
+      |   |
+      O   |
+          |
+          |
+          |
+    =========
+
+Word:           _ _ _ _ _ _
+Attempts left:  5/6
+Correct:        None
+Wrong:          E
+
+> Nope, 'E' is not in the word.
+----------------------------------------------
+Your guess: a
+
+
+      +---+
+      |   |
+      O   |
+      |   |
+          |
+          |
+    =========
+
+Word:           _ _ _ _ _ _
+Attempts left:  4/6
+Correct:        None
+Wrong:          A E
+
+> Nope, 'A' is not in the word.
+----------------------------------------------
+Your guess: z
+
+
+      +---+
+      |   |
+      O   |
+     /|   |
+          |
+          |
+    =========
+
+Word:           _ _ _ _ _ _
+Attempts left:  3/6
+Correct:        None
+Wrong:          A E Z
+
+> Nope, 'Z' is not in the word.
+----------------------------------------------
+Your guess: p
+
+
+      +---+
+      |   |
+      O   |
+     /|   |
+          |
+          |
+    =========
+
+Word:           P _ _ _ _ _
+Attempts left:  3/6
+Correct:        P
+Wrong:          A E Z
+
+> Nice! 'P' is in the word.
+----------------------------------------------
+Your guess: p
+
+
+      +---+
+      |   |
+      O   |
+     /|   |
+          |
+          |
+    =========
+
+Word:           P _ _ _ _ _
+Attempts left:  3/6
+Correct:        P
+Wrong:          A E Z
+
+> You already guessed 'P'. No attempt lost!
+----------------------------------------------
+Your guess: y
+
+
+      +---+
+      |   |
+      O   |
+     /|   |
+          |
+          |
+    =========
+
+Word:           P Y _ _ _ _
+Attempts left:  3/6
+Correct:        P Y
+Wrong:          A E Z
+
+> Nice! 'Y' is in the word.
+----------------------------------------------
+Your guess: t
+
+
+      +---+
+      |   |
+      O   |
+     /|   |
+          |
+          |
+    =========
+
+Word:           P Y T _ _ _
+Attempts left:  3/6
+Correct:        P T Y
+Wrong:          A E Z
+
+> Nice! 'T' is in the word.
+----------------------------------------------
+Your guess: h
+
+
+      +---+
+      |   |
+      O   |
+     /|   |
+          |
+          |
+    =========
+
+Word:           P Y T H _ _
+Attempts left:  3/6
+Correct:        H P T Y
+Wrong:          A E Z
+
+> Nice! 'H' is in the word.
+----------------------------------------------
+Your guess: o
+
+
+      +---+
+      |   |
+      O   |
+     /|   |
+          |
+          |
+    =========
+
+Word:           P Y T H O _
+Attempts left:  3/6
+Correct:        H O P T Y
+Wrong:          A E Z
+
+> Nice! 'O' is in the word.
+----------------------------------------------
+Your guess: n
+
+
+      +---+
+      |   |
+      O   |
+     /|   |
+          |
+          |
+    =========
+
+Word:           P Y T H O N
+Attempts left:  3/6
+Correct:        H N O P T Y
+Wrong:          A E Z
+----------------------------------------------
+
+ __     _____ ____ _____ ___  ______   ___ 
+ \ \   / /_ _/ ___|_   _/ _ \|  _ \ \ / / |
+  \ \ / / | | |     | || | | | |_) \ V /| |
+   \ V /  | | |___  | || |_| |  _ < | | |_|
+    \_/  |___\____| |_| \___/|_| \_\|_| (_)
+
+You guessed the word 'PYTHON' with 3 attempt(s) to spare!
