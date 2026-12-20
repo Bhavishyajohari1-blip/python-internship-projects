@@ -1,0 +1,2 @@
+# Optional dependency for fetching live prices via --live flag
+yfinance>=0.2.40

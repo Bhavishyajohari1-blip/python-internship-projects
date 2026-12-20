@@ -1,0 +1,9 @@
+Symbol,Security,Sector,Quantity,Buy_Price,Current_Price,Price_Source,Invested_Capital,Market_Value,Gain_Loss,Gain_Loss_Pct,Timestamp
+AAPL,Apple Inc.,Information Technology,10,185.0,232.5,sample_csv,1850.0,2325.0,475.0,25.68,2026-12-17 05:33:36
+AMZN,Amazon,Consumer Discretionary,8,175.0,206.75,sample_csv,1400.0,1654.0,254.0,18.14,2026-12-17 05:33:36
+GOOGL,Alphabet Inc. (Class A),Communication Services,12,152.5,178.4,sample_csv,1830.0,2140.8,310.8,16.98,2026-12-17 05:33:36
+INTC,Intel,Information Technology,20,31.5,24.15,sample_csv,630.0,483.0,-147.0,-23.33,2026-12-17 05:33:36
+JPM,JPMorgan Chase,Financials,6,210.0,241.6,sample_csv,1260.0,1449.6,189.6,15.05,2026-12-17 05:33:36
+MSFT,Microsoft,Information Technology,5,380.0,428.1,sample_csv,1900.0,2140.5,240.5,12.66,2026-12-17 05:33:36
+NVDA,Nvidia,Information Technology,15,98.0,136.2,sample_csv,1470.0,2043.0,573.0,38.98,2026-12-17 05:33:36
+TOTAL,7 Holdings,All Sectors,,,,,10340.0,12235.9,1895.9,18.34,2026-12-17 05:33:36
